@@ -42,6 +42,7 @@ def generate(query, retrieved_chunks,model) -> str:
     10. If the information is insufficient, say:
         "The available policy documents do not contain enough information to answer this question."
         If the retrieved information conflicts, clearly mention the conflict.
+    11. If the retrieved information covers several properties, rate plans, or room types, answer only for the one named in the question and use that property's own row or section. Never merge or average values from different properties, and never answer with "X or Y" when one value belongs to the named property.
 
     Answer:
     """
